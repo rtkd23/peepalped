@@ -1,1 +1,1 @@
-# Paste any ad provider ads.txt entries below
+# Paste any ad provider ads.txt lines here
