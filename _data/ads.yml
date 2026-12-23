@@ -1,14 +1,14 @@
 top_banner:
-  enabled: true
+  enabled: false
   code: |
-    <div style="padding:12px;border:1px dashed #10b981;border-radius:10px;text-align:center;font-size:12px;">Ad Slot: top_banner — Paste any network script here</div>
+    <!-- Paste top banner ad code here -->
 
 in_article:
   enabled: false
   code: |
-    <!-- Paste in-article ad snippet here -->
+    <!-- Paste in-article ad code here -->
 
 bottom_card:
   enabled: false
   code: |
-    <!-- Paste bottom sponsor / Ko-fi / ad snippet here -->
+    <!-- Paste bottom sponsor/ad card here -->
