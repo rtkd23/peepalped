@@ -15,6 +15,28 @@ in_article:
     <!-- Paste in-article ad code here -->
 
 bottom_card:
-  enabled: false
+  enabled: true
   code: |
-    <!-- Paste bottom sponsor/ad card here -->
+    <!-- <div id="giscus_wrap" style="margin-top:24px;"></div>
+    <script>
+      if (location.pathname.includes('/posts/')) {
+        const wrap = document.getElementById('giscus_wrap');
+        const s = document.createElement('script');
+        s.src = 'https://giscus.app/client.js';
+        s.setAttribute('data-repo', 'rtkd23/peepalped');
+        s.setAttribute('data-repo-id', 'R_kgDOWdbjeQ');
+        s.setAttribute('data-category', 'Announcements');
+        s.setAttribute('data-category-id', 'DIC_kwDOWdbjec4DOMXU');
+        s.setAttribute('data-mapping', 'pathname');
+        s.setAttribute('data-strict', '1');
+        s.setAttribute('data-reactions-enabled', '1');
+        s.setAttribute('data-emit-metadata', '0');
+        s.setAttribute('data-input-position', 'bottom');
+        s.setAttribute('data-theme', 'preferred_color_scheme');
+        s.setAttribute('data-lang', 'en');
+        s.setAttribute('crossorigin', 'anonymous');
+        s.async = true;
+        wrap.appendChild(s);
+      }
+    </script>
+    Paste bottom sponsor/ad card here -->
